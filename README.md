@@ -25,11 +25,11 @@ npx api-anything-cli https://the-site-you-use.com
 </div>
 
 <p align="center">
-  <a href="./docs/media/api-anything-motion.mp4">
-    <img src="./docs/media/api-anything-motion.gif" alt="api-anything — Browser Session to Typed SDK & MCP Server Walkthrough" width="100%" />
+  <a href="https://kimsang-agent-suite.vercel.app/#api-anything">
+    <img src="./docs/media/api-anything-motion.gif" alt="api-anything — Architectural Launch Walkthrough" width="100%" />
   </a>
   <br/>
-  <sub>▶ End-to-end HAR capture, schema synthesis & live contract verification walkthrough — <a href="./docs/media/api-anything-motion.mp4">watch full HD MP4</a></sub>
+  <sub>🔊 <strong>Watch 1080p HD Launch Film with Voiceover &amp; Sound Effects:</strong> <a href="https://kimsang-agent-suite.vercel.app/#api-anything">Play in Browser (Live Showcase)</a> · <a href="./docs/media/api-anything-motion.mp4">Download MP4</a></sub>
 </p>
 
 ```text
@@ -663,6 +663,13 @@ The `api-anything` MCP server is listed on [Glama](https://glama.ai/mcp/servers/
 
 - browse the server's tools and check its quality score
 - test the server online using [MCP Inspector](https://glama.ai/mcp/inspector) before installing anything
+
+---
+
+## Author & Commercial Integration
+
+Built and maintained by **Kimsang Silalahi** ([GitHub](https://github.com/kim40404) · [Portfolio](https://kimsilalahi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kimsang-silalahi-3a8b13308)).  
+Available for **remote Applied AI / Agent Infrastructure engineering roles** and **custom MCP, agent-security, and QA automation sprints** — reach out at [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com).
 
 ---
 
