@@ -149,7 +149,7 @@ npx api-anything-cli
 Compile committed or CI-captured `.har` fixtures into fresh TypeScript & Python SDKs, MCP servers, and OpenAPI 3.1 specs automatically on every push:
 
 ```yaml
-- uses: kim40404/api-anything@v0.1.2
+- uses: kim40404/api-anything@v0.1.3
   with:
     har: ./captures/shop.har
     out-dir: ./generated-shop-api

@@ -5,7 +5,7 @@ import { describe } from './gen/index.js';
 import { verify } from './verify.js';
 
 export const MCP_SERVER_NAME = 'api-anything';
-export const MCP_SERVER_VERSION = '0.1.2';
+export const MCP_SERVER_VERSION = '0.1.3';
 const DEFAULT_PROTOCOL_VERSION = '2025-06-18';
 const SUPPORTED_PROTOCOLS = new Set(['2024-11-05', '2025-03-26', '2025-06-18']);
 

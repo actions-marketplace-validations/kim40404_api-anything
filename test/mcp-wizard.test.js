@@ -121,7 +121,7 @@ test('api-anything mcp stdio server: initialize, tools/list, inspect, build & ve
 
     assert.equal(responses.get(1).result.protocolVersion, '2024-11-05');
     assert.equal(responses.get(1).result.serverInfo.name, 'api-anything');
-    assert.equal(responses.get(1).result.serverInfo.version, '0.1.2');
+    assert.equal(responses.get(1).result.serverInfo.version, '0.1.3');
     assert.equal(responses.get(2).result.protocolVersion, '2025-06-18');
     assert.deepEqual(responses.get(3).result, {});
 
@@ -218,15 +218,15 @@ test('api-anything wizard works with piped stdin (inspect & build) and 0-arg non
   }
 });
 
-test('server.json MCP registry manifest is valid and matches v0.1.2', () => {
+test('server.json MCP registry manifest is valid and matches v0.1.3', () => {
   const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'server.json'), 'utf8'));
   assert.equal(manifest.$schema, 'https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json');
   assert.equal(manifest.name, 'io.github.kim40404/api-anything');
-  assert.equal(manifest.version, '0.1.2');
+  assert.equal(manifest.version, '0.1.3');
   assert.equal(manifest.repository.url, 'https://github.com/kim40404/api-anything');
   assert.equal(manifest.packages[0].registry_type, 'npm');
   assert.equal(manifest.packages[0].identifier, 'api-anything-cli');
-  assert.equal(manifest.packages[0].version, '0.1.2');
+  assert.equal(manifest.packages[0].version, '0.1.3');
   assert.equal(manifest.packages[0].transport.type, 'stdio');
   assert.deepEqual(manifest.packages[0].package_arguments, [{ type: 'positional', value: 'mcp' }]);
 });
