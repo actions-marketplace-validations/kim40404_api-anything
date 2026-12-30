@@ -16,6 +16,8 @@
 ![Live Verified](https://img.shields.io/badge/live%20verified-100%25-success)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
+**[⚡ Live SDK & MCP Workbench](https://kimsang-agent-suite.vercel.app/#api-anything)** · **[🔌 1-Click Zero-Install HTTP MCP](https://kimsang-agent-suite.vercel.app/#mcp-quickstart)** · **[☁️ Run Cloud Actor on Apify](https://apify.com/kimsangsilalahi/api-anything-sdk-mcp-compiler)** · **[🚀 Custom Website-to-MCP Sprint ($149)](https://ko-fi.com/kimsangsilalahi/commissions?commissionAlias=e1bbfb4625)**
+
 Use any web application normally in a real browser for 60 seconds. `api-anything` captures the network trace, strips static noise and ad trackers, infers parameterized REST & GraphQL contracts with merged JSON Schemas, emits zero-dependency **TypeScript/ESM** (`index.mjs` + `.d.ts`) and **Python 3.9+** (`client.py`) SDKs + a stdio MCP server, and replays every read endpoint live to prove the contract holds — **without scraping HTML, calling an LLM, or writing a single secret to disk**.
 
 ```bash
