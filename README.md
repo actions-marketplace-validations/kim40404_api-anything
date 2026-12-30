@@ -657,19 +657,23 @@ A complete reference bundle (demo shop HAR + generated 12-file TypeScript/Python
 
 ---
 
-## Try it on Glama
+## Zero-Install Remote HTTP MCP, Cloud Actor & API
 
-The `api-anything` MCP server is listed on [Glama](https://glama.ai/mcp/servers/kim40404/api-anything), where you can:
+Compile HAR traffic and JSON payloads into OpenAPI 3.1, TypeScript declarations, Python clients, and MCP servers in the cloud with zero local install:
 
-- browse the server's tools and check its quality score
-- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector) before installing anything
+- **Zero-Install Remote Streamable HTTP MCP URL:** `https://kimsang-agent-suite.vercel.app/api/mcp/api-anything`
+- **Serverless Cloud Actor:** [Apify Store — API-Anything SDK & MCP Compiler](https://apify.com/kimsangsilalahi/api-anything-sdk-mcp-compiler)
+- **Hosted Cloud REST API (Free / Pro SLA):** [RapidAPI Hub — AI Agent Security Firewall & QA Suite](https://rapidapi.com/KimiSilalahi766/api/ai-agent-security-firewall-and-qa-suite)
+- **Glama Online Inspector:** [glama.ai/mcp/servers/kim40404/api-anything](https://glama.ai/mcp/servers/kim40404/api-anything) · **Official Anthropic MCP Registry:** `io.github.kim40404/api-anything`
 
 ---
 
-## Author & Commercial Integration
+## Done-For-You Custom MCP Builds, Enterprise Pack & Sponsorship
 
-Built and maintained by **Kimsang Silalahi** ([GitHub](https://github.com/kim40404) · [Portfolio](https://kimsilalahi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kimsang-silalahi-3a8b13308)).  
-Available for **remote Applied AI / Agent Infrastructure engineering roles** and **custom MCP, agent-security, and QA automation sprints** — reach out at [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com).
+- 🚀 **[Custom Website-to-MCP Server & Typed TS/Python SDK Build ($149 · 72h Delivery)](https://ko-fi.com/kimsangsilalahi/commissions?commissionAlias=e1bbfb4625)** — Have an internal SaaS dashboard or legacy web portal with no public API? Book a fixed-scope sprint and get a live-verified OpenAPI 3.1 spec, TypeScript/Python SDK, and ready-to-connect MCP server *(IDR / DANA checkout also at [kimsang-agent-suite.vercel.app/#pro-checkout](https://kimsang-agent-suite.vercel.app/#pro-checkout))*.
+- 📦 **[Enterprise AI Agent Firewall & CI DevSecOps Pack ($19 Instant ZIP)](https://ko-fi.com/s/82815aa626)** · 🧪 **[48h Web QA & Playwright Sprint ($99)](https://ko-fi.com/c/78023106f9)**
+- ❤️ **Support Open-Source Development:** [Sponsor on Ko-fi (0% platform fee, PayPal/Card)](https://ko-fi.com/kimsangsilalahi)
+- 👨‍💻 **Author & Remote Roles:** Built by **Kimsang Silalahi** ([GitHub](https://github.com/kim40404) · [Portfolio](https://kimsilalahi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kimsang-silalahi-3a8b13308) · [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com)).
 
 ---
 
