@@ -659,23 +659,18 @@ A complete reference bundle (demo shop HAR + generated 12-file TypeScript/Python
 
 ---
 
-## Zero-Install Remote HTTP MCP, Cloud Actor & API
+## Open-Core Editions: Free Local CLI vs. Managed Cloud & Custom MCP Engineering
 
-Compile HAR traffic and JSON payloads into OpenAPI 3.1, TypeScript declarations, Python clients, and MCP servers in the cloud with zero local install:
+| Edition | Who It's For | Capabilities Included | Get Started |
+| :--- | :--- | :--- | :--- |
+| **Community CLI (`MIT`, Free)** | Individual devs on local HAR/sessions | Manual local CLI & `stdio` MCP; self-managed Playwright browser capture and local auth wiring. | `npx api-anything-cli <url>` |
+| **Managed Cloud Actor & API** | Automation teams, CI & Zapier/n8n/Make | Serverless cloud HAR-to-SDK/OpenAPI/MCP compilation, scheduled schema drift checks, cloud storage & hosted REST SLA. | [Apify Cloud Actor](https://apify.com/kimsangsilalahi/api-anything-sdk-mcp-compiler) · [RapidAPI ($0–$49/mo)](https://rapidapi.com/KimiSilalahi766/api/ai-agent-security-firewall-and-qa-suite) |
+| **Done-For-You Custom MCP** | Startups & enterprise internal portals | Turnkey authenticated TypeScript/Python MCP server + OAuth/token rotation + **[AgentWall 0.06ms Security Guardrails ($750)](https://contra.com/s/UOQPPc6r-custom-mcp-server-and-sub-millisecond-agent-security-guardrail)**. | [Hire on Contra](https://contra.com/s/UOQPPc6r-custom-mcp-server-and-sub-millisecond-agent-security-guardrail) |
 
 - **Zero-Install Remote Streamable HTTP MCP URL:** `https://kimsang-agent-suite.vercel.app/api/mcp/api-anything`
-- **Serverless Cloud Actor:** [Apify Store — API-Anything SDK & MCP Compiler](https://apify.com/kimsangsilalahi/api-anything-sdk-mcp-compiler)
-- **Hosted Cloud REST API (Free / Pro SLA):** [RapidAPI Hub — AI Agent Security Firewall & QA Suite](https://rapidapi.com/KimiSilalahi766/api/ai-agent-security-firewall-and-qa-suite)
+- **Turnkey Multi-Platform AI Content Factory (Private Source Bundle):** [Content OS — 1 Idea → 10 Platforms + 60fps Motion Studio (Rp 500K)](https://kimsang-silalahi.myr.id/catalog/content-os-pabrik-konten-ai-otomatis-1-ide-10-platform-mesin-video-motion-60fps)
 - **Glama Online Inspector:** [glama.ai/mcp/servers/kim40404/api-anything](https://glama.ai/mcp/servers/kim40404/api-anything) · **Official Anthropic MCP Registry:** `io.github.kim40404/api-anything`
-
----
-
-## Done-For-You Custom MCP Builds, Enterprise Pack & Sponsorship
-
-- 🚀 **[Custom Website-to-MCP Server & Typed TS/Python SDK Build ($149 · 72h Delivery)](https://ko-fi.com/kimsangsilalahi/commissions?commissionAlias=e1bbfb4625)** — Have an internal SaaS dashboard or legacy web portal with no public API? Book a fixed-scope sprint and get a live-verified OpenAPI 3.1 spec, TypeScript/Python SDK, and ready-to-connect MCP server *(IDR / DANA checkout also at [kimsang-agent-suite.vercel.app/#pro-checkout](https://kimsang-agent-suite.vercel.app/#pro-checkout))*.
-- 📦 **[Enterprise AI Agent Firewall & CI DevSecOps Pack ($19 Instant ZIP)](https://ko-fi.com/s/82815aa626)** · 🧪 **[48h Web QA & Playwright Sprint ($99)](https://ko-fi.com/c/78023106f9)**
-- ❤️ **Support Open-Source Development:** [Sponsor on Ko-fi (0% platform fee, PayPal/Card)](https://ko-fi.com/kimsangsilalahi)
-- 👨‍💻 **Author & Remote Roles:** Built by **Kimsang Silalahi** ([GitHub](https://github.com/kim40404) · [Portfolio](https://kimsilalahi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kimsang-silalahi-3a8b13308) · [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com)).
+- 👨‍💻 **Author:** Built by **Kimsang Silalahi** ([GitHub](https://github.com/kim40404) · [Portfolio](https://kimsilalahi.vercel.app) · [Contra](https://contra.com/kimsang_silalahi_akl5uz44) · [YouTube](https://www.youtube.com/@Kimsang_Silalahi) · [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com)).
 
 ---
 
